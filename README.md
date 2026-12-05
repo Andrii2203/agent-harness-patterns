@@ -13,6 +13,7 @@
 | [skills/harness-audit/](skills/harness-audit/SKILL.md) | An Agent Skill that audits the current project against the checklist and writes a report | Let your agent do the audit |
 | [templates/AGENTS.md](templates/AGENTS.md) | A short root instruction file (under 60 lines) that follows the patterns | Start a new project right |
 | [SOURCES.md](SOURCES.md) | All sources with dates, links and quality labels | Check any claim yourself |
+| [research/](research/README.md) | Notes per source, the map, ID mapping, completeness record and download scripts (texts are linked, not copied) | Trace a pattern back to its sources, or repeat the process |
 
 ## The patterns at a glance
 

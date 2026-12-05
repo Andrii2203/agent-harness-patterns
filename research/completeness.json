@@ -1,0 +1,148 @@
+{
+ "name": "джерела мапи agent harness",
+ "data": [
+  "harness_map/compact/s01e01-can-you-trust-your-scraped-data-data-quality-with-artur-sadursk.txt",
+  "harness_map/compact/s01e02-agents-for-web-scraping-hype-reality-and-what-s-next.txt",
+  "harness_map/compact/s01e03-the-ever-changing-landscape-of-antiban-tech-what-it-means-for-y.txt",
+  "harness_map/compact/s01e04-building-your-own-antibot-n8n-web-scraping-and-more.txt",
+  "harness_map/compact/s01e05-web-scraping-deployments-proxy-infrastructure-and-sourdough.txt",
+  "harness_map/compact/s01e06-hermes-agents-and-penmanship-how-an-analogue-hobby-helped-us-sh.txt",
+  "harness_map/compact/s01e07-ai-harnesses-system-prompts-and-what-models-we-use.txt",
+  "harness_map/compact/s01e08-scrapy-python-web-data-and-mushroom-soup.txt",
+  "harness_map/compact/s01e09-harness-engineering-with-ian-johnson.txt",
+  "harness_map/compact/s01e10-agentic-scraping-and-more.txt",
+  "harness_map/compact/s01e11-deepseek-harness-agents-and-why-i-love-linux.txt",
+  "harness_map/compact/s01e12-web-scraping-browsers-fingerprints-cdp-with-pawe-miech.txt",
+  "harness_map/compact/s01e13-ai-classifiers-web-scraping-with-jev-and-product-variants.txt",
+  "harness_map/compact/s01e14-ai-can-build-your-scraper-can-it-keep-it-running.txt",
+  "harness_map/text2/anth_writing_tools.txt",
+  "harness_map/text2/arxiv_2603_03329.txt",
+  "harness_map/text2/arxiv_2603_08640.txt",
+  "harness_map/text2/arxiv_2603_25723.txt",
+  "harness_map/text2/arxiv_2603_28052.txt",
+  "harness_map/text2/browseruse_bitter.txt",
+  "harness_map/text2/cognition_multi.txt",
+  "harness_map/text2/fowler_cost.txt",
+  "harness_map/text2/gbrain_gist.txt",
+  "harness_map/text2/humanlayer_claudemd.txt",
+  "harness_map/text2/langchain_anatomy.txt",
+  "harness_map/text3/2601.20404.txt",
+  "harness_map/text3/2602.01465.txt",
+  "harness_map/text3/2602.11988.txt",
+  "harness_map/text3/2603.03329.txt",
+  "harness_map/text3/2603.08640.txt",
+  "harness_map/text3/2603.25723.txt",
+  "harness_map/text3/2603.28052.txt",
+  "harness_map/text3/2604.25850.txt",
+  "harness_map/text3/2605.27922.txt",
+  "harness_map/text3/2606.09498.txt",
+  "harness_map/text3/2607.14159.txt",
+  "harness_map/text3/2607.22585.txt",
+  "harness_map/text3/2607.27250.txt",
+  "harness_map/text3/2608.13867.txt",
+  "harness_map/text3/2608.23550.txt",
+  "harness_map/text3/2608.27443.txt",
+  "harness_map/text3/2609.00006.txt",
+  "harness_map/text3/2609.20804.txt",
+  "harness_map/text3/2609.40303.txt",
+  "harness_map/text3/2610.04433.txt",
+  "harness_map/text3/2610.32483.txt",
+  "harness_map/text3/2610.35992.txt",
+  "harness_map/text3/2611.06946.txt",
+  "harness_map/text3/_body.txt",
+  "harness_map/text3/marmelab_state.txt",
+  "harness_map/text3/post_1.txt",
+  "harness_map/text3/post_2.txt",
+  "harness_map/text3/post_3.txt",
+  "harness_map/text3/post_4.txt",
+  "harness_map/text3/post_5.txt",
+  "harness_map/text3/post_6.txt",
+  "harness_map/text3/vercel_80pct.txt",
+  "harness_map/text3/weng_harness.txt",
+  "harness_map/text/anth_agent_sdk.txt",
+  "harness_map/text/anth_building_effective.txt",
+  "harness_map/text/anth_context_eng.txt",
+  "harness_map/text/anth_effective_harnesses.txt",
+  "harness_map/text/anth_evals.txt",
+  "harness_map/text/anth_harness_design_apps.txt",
+  "harness_map/text/anth_managed_agents.txt",
+  "harness_map/text/claude_3_patterns.txt",
+  "harness_map/text/claude_verification.txt",
+  "harness_map/text/devto_definitions.txt",
+  "harness_map/text/fowler_harness.txt",
+  "harness_map/text/fowler_memo.txt",
+  "harness_map/text/leehanchung.txt",
+  "harness_map/text/openai_harness.txt",
+  "harness_map/text/oreilly_radar.txt",
+  "harness_map/text/osmani.txt"
+ ],
+ "data_files": 74,
+ "data_sha256": "80757840981ced0b24b3836144aedaff8f102559b7034f6c45ac7698f1416285",
+ "weight": "items",
+ "ceiling": {
+  "source": "RSS Extract Data: аудіо-епізоди",
+  "source_total": 14,
+  "got": 14
+ },
+ "methods": [],
+ "wider": [
+  {
+   "what": "статті й документи з посилань прочитаних (22)",
+   "status": "взято",
+   "why": "S1–S23 у harness_notes.md"
+  },
+  {
+   "what": "текстові пости подкасту без аудіо (6)",
+   "status": "взято",
+   "why": "P15: прочитано, про харнес нічого"
+  },
+  {
+   "what": "пошук нових джерел поза посиланнями прочитаних",
+   "status": "взято",
+   "why": "T1–T20: 17 arXiv + Weng + marmelab"
+  },
+  {
+   "what": "книга Ian Johnson (Leanpub)",
+   "status": "не взято",
+   "why": "рішення автора 05.12: не купувати (платна; є інтерв'ю P09 і 26 первинних джерел)"
+  },
+  {
+   "what": "книга kenimoto (dev.to)",
+   "status": "не взято",
+   "why": "рішення автора 05.12: не купувати (платна; автор-оглядач)"
+  },
+  {
+   "what": "ведучі з T19/T6: Yan 113 учасників, Agyn, Vercel, Lulla, AHE, Self-Harness",
+   "status": "взято",
+   "why": "T21–T26: первинні прочитано"
+  }
+ ],
+ "deeper": [
+  {
+   "what": "arXiv 2603.25723/28052/03329/08640",
+   "status": "взято",
+   "why": "T14–T17: повні тексти, ключові розділи"
+  },
+  {
+   "what": "GBrain spec (Garry Tan)",
+   "status": "взято",
+   "why": "дочитано 05.12"
+  },
+  {
+   "what": "T6 монографія Jarmak 2608.13867: решта ≈ 65% (розд. 3, 5, 7, 9–13, 19 повністю)",
+   "status": "не взято",
+   "why": "рішення автора 05.12: лишити ≈ 35% (вступи 20 розд. + ключові підрозділи); решта поза темами патернів"
+  },
+  {
+   "what": "T5 анатомія 11 харнесів 2609.00006 §2–12",
+   "status": "взято",
+   "why": "§2, 6.5, 8.1–8.3, 9, 10.7–10.10 і всі 12 спостережень; пропущено опис реалізацій"
+  },
+  {
+   "what": "T10–T13, T20–T21: методи й обмеження",
+   "status": "взято",
+   "why": "прочитано; сила доказу оцінена в harness_notes.md"
+  }
+ ],
+ "recapture": null
+}
