@@ -16,7 +16,7 @@ You are auditing the *harness* of this project, meaning everything around the mo
    - test, lint and type-check commands; acceptance tests; eval sets;
    - state and handoff files (progress, task lists, logs, lessons or incident files).
 2. **Measure.** Count the lines in always-loaded instruction text. Count the rules that a tool could enforce instead. Note retry and budget limits if they exist in config.
-3. **Answer the checklist.** For each of the 19 questions in the `CHECKLIST.md` bundled next to this file, answer **yes**, **partly** or **no**, and give the evidence: a path, a line or a number. With no evidence, the answer is **no**. Do not guess.
+3. **Answer the checklist.** For each of the 20 questions in the `CHECKLIST.md` bundled next to this file, answer **yes**, **partly** or **no**, and give the evidence: a path, a line or a number. With no evidence, the answer is **no**. Do not guess.
 4. **Report.** Write `harness-audit-<YYYY-MM-DD>.md` in the project root:
    - a table: pattern, answer, evidence;
    - the top 3 gaps, ordered by the human attention or risk they cost, each with one concrete next step and the pattern it comes from;
